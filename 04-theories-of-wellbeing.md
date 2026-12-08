@@ -223,7 +223,7 @@ El próximo capítulo aborda la _ética de la población_, y cómo evaluar resul
 
 [^4]: Para una exposición y discusión más detallada del hedonismo, véase {{< cite Moore2004Hedonism >}}
 [^5]: El hedonismo sobre el bienestar no debe confundirse con el _hedonismo psicológico_, la dudosa afirmación empírica de que los seres humanos siempre persiguen lo que les proporcionará la mayor felicidad.
-[^6]: Este punto de vista se conoce como _[egoísmo ético](https://altruismoeficaz.net/temas/egoismo)_.
+[^6]: Este punto de vista se conoce como _[egoísmo ético](https://es.wikipedia.org/wiki/Egoísmo_ético)_.
 [^7]: Cf. {{< cite Sinhababu2015EpistemicArgumentFor >}}, y su ensayo invitado, [Naturalistic Arguments for Ethical Hedonism](https://utilitarianism.net/guest-essays/naturalistic-arguments-for-ethical-hedonism/).
 [^8]:
     Para controlar esto, imaginemos una sociedad de sádicos utilitaristas que están restringidos moralmente en su sadismo de manera estricta: nunca permitirían dañar a otro a menos que ello causara mayores beneficios netos a otros (incluidos ellos mismos). Podríamos incluso imaginar que están dispuestos a someterse ellos mismos a torturas si ello beneficia a un número suficiente de personas. (Quizá echen a suertes la elección de la víctima, en una analogía sádica de la _Lotería de la supervivencia_ de John Harris.) Cuando se estipula que los sádicos tienen conciencia moral de este modo, puede ser más fácil aceptar que su placer sádico cuenta como un bien en sí mismo.
