@@ -198,7 +198,7 @@ El siguiente capítulo analiza varias de las objeciones más importantes al util
 
 [^22]: Por ejemplo, {{< cite Taurek1977ShouldNumbersCount >}}
 [^23]:
-    Incluso John Rawls, el padre de la ética contractualista y un destacado crítico del utilitarismo, se mantuvo comprometido con el aspecto central del consecuencialismo, escribiendo que “[t]odas las doctrinas éticas que merecen nuestra atención tienen en cuenta las consecuencias a la hora de juzgar la correción. Una que no lo hiciera sería simplemente irracional y loca."
+    Incluso John Rawls, el padre de la ética contractualista y un destacado crítico del utilitarismo, se mantuvo comprometido con el aspecto central del consecuencialismo, escribiendo que “[t]odas las doctrinas éticas dignas de atención toman en cuenta las consecuencias al juzgar lo justo. Si alguna no lo hace así sería irracional”
 
     {{< cite Rawls1995TeoriaDeJusticia "p. 41" >}}
 
