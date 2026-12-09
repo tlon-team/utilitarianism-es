@@ -356,7 +356,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
 
     La formulación original más larga de Parfit era la siguiente: "Para cualquier población posible de al menos diez mil millones de personas, todas con una calidad de vida muy alta, debe haber alguna población imaginable mucho mayor cuya existencia, si las demás cosas son iguales, sería mejor aunque sus miembros tengan vidas apenas dignas de ser vividas."
 
-    {{< cite Parfit1984ReasonsPersons "p. 342" >}}
+    {{< cite Parfit2004RazonesPersonas "pp. 665–666" >}}
 
     La perspectiva total implica además la _conclusión muy repugnante_, según la cual un número suficiente de vidas apenas dignas de ser vividas puede pesar más que cualquier número de vidas adicionales arbitrariamente miserables.
 
@@ -384,7 +384,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
 
     {{< cite Huemer2008DefenceRepugnance >}}
 
-[^17]: {{< cite Parfit1984ReasonsPersons "cap. 19" >}}
+[^17]: {{< cite Parfit2004RazonesPersonas "cap. 19" >}}
 [^18]: Al menos bajo supuestos normales. Como veremos más adelante, esto ya no se sigue si, además de la tricotomía estándar de las relaciones de valor (ser _mayor que_, _menor que_ y _precisamente igual_), existe una cuarta relación de estar _a la par_. La razón es que B podría ser mejor que A+, mientras que _tanto_ A+ como B están meramente a la par de A.
 [^19]:
     {{< cite Spears2021RepugnantConclusions >}}
@@ -411,7 +411,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
     {{< cite Huemer2008DefenceRepugnance >}}
 
 [^25]: Obsérvese que las perspectivas promedio y total _siempre_ coinciden en la clasificación de los resultados cuando éstos contienen el mismo número de individuos. En tales casos, se dice que ambas teorías son "extensionalmente equivalentes".
-[^26]: Se trata de una variación del caso _Infierno tres_ de {{< cite Parfit1984ReasonsPersons "p. 422" >}}
+[^26]: Se trata de una variación del caso _Infierno tres_ de {{< cite Parfit2004RazonesPersonas "pp. 719–720" >}}
 [^27]:
     Definición adaptada de {{< cite Arrhenius2000ImpossibilityTheoremWelfarist >}}
 
@@ -430,7 +430,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
 
     Cf. {{< cite Greaves2017PopulationAxiology >}}
 
-[^31]: {{< cite Parfit1984ReasonsPersons "cap. 18" >}}
+[^31]: {{< cite Parfit2004RazonesPersonas "cap. 18" >}}
 [^32]: Consideremos un mundo bueno con mil millones de personas felices y una sola persona miserable. Imaginemos que aumentamos repetidamente el número de personas felices y miserables de acuerdo con un mismo factor: diez mil millones de personas felices y diez personas miserables, cien mil millones de personas felices y cien personas miserables, etc. Para una población suficientemente grande, cada vez que aumentamos su tamaño de esta manera, el mundo empeora (según estas teorías asimétricas) hasta que finalmente llegamos a un mundo globalmente malo.
 [^33]: Para un intento de este tipo, véase la sección 7.2.2 de {{< cite Chappell2021ParfitEthics >}}
 [^34]: Generalmente se supone que el nivel crítico no es negativo, es decir, es positivo o cero. Un nivel crítico negativo atribuiría inverosímilmente un valor positivo a (algunas) vidas negativas.
@@ -484,7 +484,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
 
     {{< cite Heyd1988ProcreationAndValue >}}
 
-[^49]: Cf. el caso del "niño desgraciado" de Parfit. {{< cite Parfit1984ReasonsPersons "p. 391" >}}
+[^49]: Cf. el caso del "niño desgraciado" de Parfit. {{< cite Parfit2004RazonesPersonas "p. 671" >}}
 [^50]:
     {{< cite McMahan2013CausingPeopleExist >}}
 

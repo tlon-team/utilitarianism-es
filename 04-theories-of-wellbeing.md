@@ -231,13 +231,13 @@ El próximo capítulo aborda la _ética de la población_, y cómo evaluar resul
     {{< cite Harris1975SurvivalLottery >}}
 
 [^9]: A menos que valoremos más la simplicidad del utilitarismo hedonista que dar cabida a estas intuiciones.
-[^10]: Esta descripción fue adaptada de {{< cite Nozick1974AnarchyStateAnd "p. 42" >}}
+[^10]: Esta descripción fue adaptada de {{< cite Nozick1988AnarquiaEstadoUtopia "pp. 53–54" >}}
 [^11]: Por supuesto, uno podría estar de acuerdo con el punto general de Nozick al considerar la vida en la máquina de experiencias como superior al menos a _algunas_ vidas “reales” (por ejemplo, algunas vidas infelices), de modo que “conectarse" podría ser aconsejable en algunas circunstancias.
-[^12]: {{< cite Nozick1974AnarchyStateAnd "p. 43" >}}
+[^12]: {{< cite Nozick1988AnarquiaEstadoUtopia "p. 54" >}}
 [^13]:
     Nozick afirmaba además que queremos vivir "en contacto con la realidad", pero no está claro que haya ninguna pérdida de bienestar por vivir e interactuar con otros en un mundo virtual compartido como el representado en _[The Matrix](https://es.wikipedia.org/wiki/The_Matrix)_. Un mundo virtual compartido podría, a diferencia de la máquina de experiencias, satisfacer muchos de nuestros valores y deseos no hedónicos, como tener amigos y relaciones afectivas.
 
-    {{< cite Nozick1974AnarchyStateAnd "p. 45" >}}
+    {{< cite Nozick1988AnarquiaEstadoUtopia "p. 55" >}}
 
 [^14]: {{< cite Weijers2014NozickExperienceMachine >}} De manera desconcertante, muchos encuestados informaron que preferirían la conexión a la máquina de experiencias al elegir por otra persona, incluso cuando no elegirían esto para sí mismos.
 [^15]:
@@ -260,7 +260,7 @@ El próximo capítulo aborda la _ética de la población_, y cómo evaluar resul
 [^20]: Esta es la sugerencia de Parfit en {{< cite -Parfit1984ReasonsPersons >}} Para una restricción alternativa basada en la _atracción genuina_, véase {{< cite Heathwood2019WhichDesiresAre >}}
 [^21]: Según argumenta [John Stuart Mill](https://altruismoeficaz.net/autores/john-stuart-mill) en su libro de 1859, {{< cite -Mill1859Liberty >}}
 [^22]:
-    {{< cite Rawls1971TheoryJustice "p. 432" >}}
+    {{< cite Rawls1995TeoriaDeJusticia "p. 392" >}}
 
     Algunos teóricos del deseo podrían restringir el enfoque a deseos "calientes", que presentan sus objetos como algo que es de algún modo atractivo para el sujeto, en contraste con las meras motivaciones compulsivas. Pero el contraejemplo puede adaptarse para abarcar la perspectiva del deseo "caliente" de la siguiente manera: supongamos además que el agente sufre de una grave pérdida de memoria, por lo que ni siquiera aprecia cuándo se satisface este deseo. Aún así, es lo que quiere que ocurra, hasta el punto de que preferiría contar hierba (sin darse cuenta) a hacer una pausa para tomar un medicamento que le devolviera el funcionamiento cognitivo y la capacidad de disfrutar (sin generar nuevos deseos más fuertes). De nuevo, esta preferencia parece patológica y del tipo que debe ser ignorada por el bien del sujeto.
 
@@ -269,7 +269,7 @@ El próximo capítulo aborda la _ética de la población_, y cómo evaluar resul
 
     {{< cite Heathwood2005ProblemDefectiveDesires >}}
 
-[^24]: Adaptado de {{< cite Parfit1984ReasonsPersons "p. 497" >}} Parfit estipula que el agente tiene garantizado un suministro de droga para toda la vida, y que la droga en cuestión no plantea ningún riesgo para la salud ni efectos secundarios adversos aparte de la adicción extrema.
+[^24]: Adaptado de {{< cite Parfit2004RazonesPersonas "p. 838" >}} Parfit estipula que el agente tiene garantizado un suministro de droga para toda la vida, y que la droga en cuestión no plantea ningún riesgo para la salud ni efectos secundarios adversos aparte de la adicción extrema.
 [^25]: Ponderados según la fuerza de cada deseo. Por ejemplo, uno puede estar mejor en términos netos si tiene un deseo muy fuerte satisfecho y dos muy débiles frustrados.
 [^26]: Es decir, el mejor futuro en términos del _bienestar de este individuo_. Aún podría tener razones morales para elegir un futuro diferente, ya que ser profesor o bombero seguramente ayudaría más a los demás. Pero incluso la afirmación limitada de que la drogadicción es lo mejor _para este individuo_ parecerá contraintuitiva a muchos.
 [^27]: Los deseos pasados de evitar este resultado tendrían hasta cierto punto un efecto negativo, a menos que se incorpore un "requisito de concurrencia" según el cual sólo cuentan los deseos que existen _al mismo tiempo_ que su satisfacción. Las perspectivas que incorporan este requisito tienen, pues, aún más dificultades para evitar la implicación de que tales satisfacciones de deseo inducidas pueden anular fácilmente las preferencias presentes de la persona.

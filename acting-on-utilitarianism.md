@@ -245,7 +245,7 @@ Para hacer el mayor bien posible, los utilitaristas suelen donar dinero a organi
 [^21]: {{< cite Simcikas2019CorporateCampaignsAffect >}}
 [^22]: Cf. {{< cite AnimalCharityEvaluators2016WhyFarmedAnimals >}}
 [^23]:
-    {{< cite Parfit1984ReasonsPersons "p. 454" >}}
+    {{< cite Parfit2004RazonesPersonas "p. 766" >}}
 
     Nótese que esto no es técnicamente exacto. Algunas distopías concebibles (que contienen enorme sufrimiento) serían incluso peores que la extinción humana.
 

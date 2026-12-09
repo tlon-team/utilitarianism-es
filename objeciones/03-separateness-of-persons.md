@@ -122,14 +122,14 @@ Hemos visto que la objeción de la "separación de las personas" al utilitarismo
 - {{< cite Rawls1971TheoryJustice >}}
 - {{< cite Scanlon1998WhatWeOwe >}}
 
-[^1]: {{< cite Rawls1971TheoryJustice "p. 27" >}}
+[^1]: {{< cite Rawls1995TeoriaDeJusticia "p. 38" >}}
 [^2]:
     R.M. Hare insiste en el desafío: "Preocuparse por alguien es buscar su bien, o tratar de promover sus intereses; y preocuparse por igual por todas las personas es buscar igualmente su bien, o dar la misma importancia a sus intereses, que es exactamente lo que exige el utilitarismo. Hacer esto es tratar los intereses de los demás de la misma manera que una persona prudente trata sus propios intereses, presentes y futuros… Hacer esto no es dejar de 'insistir en la separación de las personas'". Véase:
 
     {{< cite Hare1984RightsUtilityAnd "p. 107" >}}
 
 [^3]: {{< cite Brink2020ConsequentialismSeparatenessOf >}}
-[^4]: {{< cite Nozick1974AnarchyStateAnd "p. 33" >}}
+[^4]: {{< cite Nozick1988AnarquiaEstadoUtopia "p. 45" >}}
 [^5]: Aunque otra línea de respuesta interesante sería apelar a un argumento de [velo de la ignorancia](/argumentos-a-favor-del-utilitarismo/#el-velo-de-la-ignorancia). Mientras que el individuo que resulta perjudicado no es compensado por el perjuicio _en el momento_, cada individuo debería estar dispuesto _por adelantado_ (es decir, desde detrás del velo de la ignorancia) a aceptar compensaciones utilitaristas, ya que ésta es la mejor manera de maximizar su propio bienestar, en términos esperados.
 [^6]: {{< cite Lazari-Radek2017UtilitarianismVeryShort "p. 82" >}}
 [^7]:

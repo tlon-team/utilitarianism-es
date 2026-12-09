@@ -200,7 +200,7 @@ El siguiente capítulo analiza varias de las objeciones más importantes al util
 [^23]:
     Incluso John Rawls, el padre de la ética contractualista y un destacado crítico del utilitarismo, se mantuvo comprometido con el aspecto central del consecuencialismo, escribiendo que “[t]odas las doctrinas éticas que merecen nuestra atención tienen en cuenta las consecuencias a la hora de juzgar la correción. Una que no lo hiciera sería simplemente irracional y loca."
 
-    {{< cite Rawls1971TheoryJustice "p. 26" >}}
+    {{< cite Rawls1995TeoriaDeJusticia "p. 41" >}}
 
 [^24]: Una salvedad importante: los no consecuencialistas pueden sentirse más atraídos por [las perspectivas centradas en las personas afectadas de la ética de la población](/etica-de-la-poblacion/#las-perspectivas-centradas-en-las-personas-afectadas-y-la-asimetría-procreativa), lo que podría hacer que dieran mucha menos importancia a los intereses de las generaciones futuras.
 [^25]: Tomamos prestada esta metáfora de {{< cite Parfit2011WhatMatters >}} Parfit utilizó la metáfora del alpinismo para apoyar la afirmación más ambiciosa de que las diferentes tradiciones morales (consecuencialista, kantiana y contractualista) pueden acabar convergiendo en la misma _teoría_ moral. Nosotros no hacemos tal afirmación.

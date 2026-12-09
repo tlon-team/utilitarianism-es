@@ -88,9 +88,9 @@ Frente a quienes insisten en la parcialidad en un nivel teórico fundamental, lo
 [^5]:
     Esto está estrechamente relacionado con la objeción de la "esquizofrenia moral" al utilitarismo sofisticado, discutida en el artículo sobre [la objeción de la alienación](/objeciones/alienacion/#el-utilitarismo-sofisticado). Sin embargo, la objeción que nos ocupa aquí parece más débil. La objeción de la alienación se refería a cosas que el utilitarismo supuestamente no valoraba _en absoluto_. Mientras que, en este caso, el utilitarismo ciertamente valora el bienestar de un hijo; la cuestión es sólo si hay alguna justificación para una preocupación _incluso mayor_. Parece intrínsecamente más difícil tener una confianza firme en tales cuestiones de grado.
 [^6]: {{< cite "Lazari-Radek2012ObjectivityEthicsUnity" >}}
-[^7]: {{< cite Parfit1984ReasonsPersons "p. 97" >}}
+[^7]: {{< cite Parfit2004RazonesPersonas "pp. 209–210" >}}
 [^8]:
-    {{< cite Parfit1984ReasonsPersons "p. 103" >}}
+    {{< cite Parfit2004RazonesPersonas "p. 220" >}}
 
     Como señala Parfit, una revisión mínima prohibiría temporalmente la parcialidad precisamente en este tipo de situaciones en las que una mayor cooperación redundara en el interés de _todos_ (siempre que se espere que un número suficiente de personas cooperen de igual modo). Esta revisión mínima puede parecer _ad hoc_ si la parcialidad es _fundamental_ para la ética, pero tiene mucho más sentido en los enfoques utilitaristas que consideran la parcialidad como algo justificado meramente desde un punto de vista instrumental.
 

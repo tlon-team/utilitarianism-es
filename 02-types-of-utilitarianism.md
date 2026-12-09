@@ -327,7 +327,7 @@ En el capítulo siguiente se discuten argumentos a favor del utilitarismo y del 
 [^9]:
     Técnicamente, una tercera posibilidad sería reducir el número de vidas negativas. De hecho, muchos utilitaristas apoyan la eutanasia (voluntaria), basándose en el reconocimiento de que una vida de sufrimiento puede ser peor que ninguna vida.
 
-    Véase, por ejemplo, {{< cite Singer1993PracticalEthics "cap. 7" >}}
+    Véase, por ejemplo, {{< cite Singer1995EticaPractica "cap. 7" >}}
 
 [^10]:
     La noción de vida positiva, crucial para la perspectiva total, solo tiene sentido en relación con un punto cero en la escala del bienestar. Este punto cero es el umbral a partir del cual la vida se vuelve "digna de ser vivida". Una "vida neutra", en el nivel 0 de bienestar, no es ni "digna de ser vivida" ni "no digna de ser vivida". Puede ser una vida sin valor ni disvalor, o una vida con exactamente tanto valor como disvalor.
@@ -337,7 +337,7 @@ En el capítulo siguiente se discuten argumentos a favor del utilitarismo y del 
 [^11]:
     Pero nótese que no coincide directamente con lo que Bentham y Mill entendían por utilitarismo. Por ejemplo, Bentham decía que las acciones deben evaluarse "según la tendencia" por la que aumentan o disminuyen el bienestar. Del mismo modo, Mill sostenía que "las acciones son correctas en la medida en que tienden a promover la felicidad, incorrectas en la medida en que tienden a producir lo contrario de la felicidad".
 
-    {{< cite Bentham1789IntroductionPrinciplesMorals "cap. 1" >}}
+    {{< cite Bentham2008PrincipiosDeMoral "cap. 1" >}}
 
     {{< cite Mill2022Utilitarianism "cap. 1" >}}
 
@@ -374,7 +374,7 @@ En el capítulo siguiente se discuten argumentos a favor del utilitarismo y del 
 [^24]:
     Jeremy Bentham rechazó el utilitarismo de un solo nivel, escribiendo que "no es de esperar que este proceso [el cálculo de las consecuencias esperadas] deba seguirse estrictamente antes de cada juicio moral."
 
-    {{< cite Bentham1789IntroductionPrinciplesMorals "cap. 4" >}}
+    {{< cite Bentham2008PrincipiosDeMoral "cap. 4" >}}
 
     Henry Sidgwick está de acuerdo: escribe que "el fin que da el criterio de rectitud no tiene por qué ser siempre el fin al que conscientemente aspiramos; y si la experiencia demuestra que la felicidad general se alcanzará mejor si los hombres actúan frecuentemente por motivos distintos de la pura filantropía universal, esos otros motivos son preferibles según los principios utilitaristas".
 

@@ -162,7 +162,7 @@ El siguiente capítulo analiza las teorías del bienestar, es decir, lo que se c
     Véase también {{< cite Goodin1995UtilitarianismPublicPhilosophy >}}
 
 [^6]:
-    Peter Singer sostiene, en relación con lo anterior, que "llegamos rápidamente al utilitarismo de las preferencias como posición inicial una vez que el aspecto universal de la ética es aplicado a decisiones pre-éticas simples." ({{< cite Singer1993PracticalEthics "cap. 1" >}})
+    Peter Singer sostiene, en relación con lo anterior, que "llegamos rápidamente al utilitarismo de las preferencias como posición inicial una vez que el aspecto universal de la ética es aplicado a decisiones pre-éticas simples." ({{< cite Singer1995EticaPractica "cap. 1" >}})
 [^7]: {{< cite Smart1956ExtremeRestrictedUtilitarianism >}}
 [^8]:
     El experimento mental del "velo de la ignorancia" fue desarrollado originalmente por Vickrey y Harsanyi, aunque hoy en día se asocia más a menudo con John Rawls, que acuñó el término y modificó el experimento para llegar a conclusiones diferentes. En concreto, Rawls apeló a una versión en la que además se ignoran las probabilidades relativas de acabar en varias posiciones, para bloquear las implicaciones utilitaristas y argumentar en su lugar a favor de una posición "maximin" que da prioridad léxica al aumento del bienestar de los más desfavorecidos.
