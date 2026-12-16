@@ -104,8 +104,8 @@ En el capítulo siguiente se analizan más a fondo los cuatro elementos de las t
 
 ### Los clásicos
 
-- {{< cite Bentham2017IntroductionToPrinciples >}}
-- {{< cite Mill2005Utilitarianism >}}
+- {{< cite Bentham2008PrincipiosDeMoral >}}
+- {{< cite Mill2014Utilitarismo >}}
 - {{< cite Sidgwick2011MethodsOfEthics >}}
 
 ### Más información

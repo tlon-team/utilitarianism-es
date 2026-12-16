@@ -204,7 +204,7 @@ El siguiente capítulo analiza algunas teorías rivales importantes que pueden s
 [^3]: {{< cite GiveWell2010YourDollarGoes >}}
 [^4]: {{< cite Berman2018ImpedimentsEffectiveAltruism >}}
 [^5]: Los argumentos a favor de la neutralidad respecto a las causas se exponen en {{< cite SentiencePolitics2016BenefitsCauseneutrality >}}
-[^6]: {{< cite Ord2013MoralImperativeCosteffectiveness >}}
+[^6]: {{< cite Ord2019MoralImperativeCosteffectiveness >}}
 [^7]: Cf. {{< cite Singer2011ExpandingCircleEthics >}}
 [^8]: {{< cite Singer2011PracticalEthics "p. 50" >}}
 [^9]: Cf. {{< cite MacAskill2015DoingGoodBetter "cap. 1" >}}

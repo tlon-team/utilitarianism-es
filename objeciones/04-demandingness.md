@@ -83,7 +83,7 @@ Por último, los defensores del utilitarismo pueden simplemente aceptar que la m
 - {{< cite Kagan1982DoesConsequentialismDemand >}}
 - {{< cite "Lazari-Radek2014PointViewUniverse" "pp. 317–336" >}}
 - {{< cite Mogensen2021MoralDemandsFar >}}
-- {{< cite Singer1972FamineAffluenceMorality >}}
+- {{< cite Singer2016FamineAffluenceMorality >}}
 - {{< cite Sobel2007ImpotenceDemandingnessObjection >}}
 - {{< cite Wolf1982MoralSaints >}}
 

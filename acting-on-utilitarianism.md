@@ -41,7 +41,7 @@ Dada la utilidad marginal decreciente del dinero, el flagelo de la desigualdad m
 
 El utilitarismo implica que ayudar a los demás debe ser una parte central de nuestras vidas. Además, el utilitarismo nos insta a utilizar nuestros recursos no solo para hacer el bien, sino para hacer el mayor bien posible. Si no conseguimos producir el mejor resultado posible, morirá más gente de la que tenía que morir o sufrirá daños mayores de los que tenía que sufrir. Si pensamos que los graves daños que sufren otras personas en este mundo son lo suficientemente urgentes como para que tengamos el deber de utilizar parte de nuestros recursos para impedir que ocurran, ese mismo deber nos exige utilizar esos recursos de forma que ayuden lo máximo posible.
 
-¿Cuánto debemos sacrificar en beneficio de los demás? Tratándose de ciudadanos acomodados de los países ricos, el utilitarismo dirá que deben donar una parte sustancial de sus recursos para ayudar a los demás. Sin embargo, los utilitaristas reconocen que, a la hora de decidir cuánto hay que donar, es importante no consentir que lo mejor sea enemigo de lo bueno. Sería un error donar tanto a corto plazo que luego nos sintiéramos miserables y nos agotáramos. En la práctica, la mayoría de los utilitaristas intentan calcular un nivel de sacrificio que les resulte sostenible a largo plazo; para los [utilitaristas centrados en las donaciones](https://80000hours.org/articles/earning-to-give/), suele estar entre el 10 % y el 50 % de sus ingresos.
+¿Cuánto debemos sacrificar en beneficio de los demás? Tratándose de ciudadanos acomodados de los países ricos, el utilitarismo dirá que deben donar una parte sustancial de sus recursos para ayudar a los demás. Sin embargo, los utilitaristas reconocen que, a la hora de decidir cuánto hay que donar, es importante no consentir que lo mejor sea enemigo de lo bueno. Sería un error donar tanto a corto plazo que luego nos sintiéramos miserables y nos agotáramos. En la práctica, la mayoría de los utilitaristas intentan calcular un nivel de sacrificio que les resulte sostenible a largo plazo; para los [utilitaristas centrados en las donaciones](https://altruismoeficaz.net/temas/ganar-para-donar), suele estar entre el 10 % y el 50 % de sus ingresos.
 
 ## El altruismo eficaz
 
@@ -148,7 +148,7 @@ Quizá resulte sorprendente que asumir un compromiso personal significativo de a
 
 Una segunda forma de ayudar a resolver los problemas más importantes del mundo es elegir la carrera profesional adecuada: la mayoría de nosotros dedicaremos unas 80 000 horas a lo largo de nuestra vida a nuestra carrera profesional y algunas carreras tienen un impacto mucho mayor que otras. La elección de una carrera profesional es, por tanto, una de las decisiones morales más importantes en la vida de una persona. Si utilizamos este tiempo para resolver los problemas más apremiantes, podemos tener un impacto enorme. Sin embargo, no es en absoluto obvio cuáles son las carreras profesionales que nos permitirán hacer el mayor bien desde una perspectiva utilitarista.
 
-Afortunadamente, hay investigaciones que nos ayudan a tomar decisiones más informadas. La organización [80 000 Horas](https://80000hours.org/)[^38] aspira a ayudar a la gente a utilizar su carrera profesional para resolver los problemas más apremiantes del mundo. Para ello, investigan cómo las personas pueden maximizar el impacto social de sus carreras profesionales, ofrecen asesoramiento en línea y apoyan a los lectores con condiciones para trabajar en áreas prioritarias.
+Afortunadamente, hay investigaciones que nos ayudan a tomar decisiones más informadas. La organización [80 000 Horas](https://80000hours.global/es)[^38] aspira a ayudar a la gente a utilizar su carrera profesional para resolver los problemas más apremiantes del mundo. Para ello, investigan cómo las personas pueden maximizar el impacto social de sus carreras profesionales, ofrecen asesoramiento en línea y apoyan a los lectores con condiciones para trabajar en áreas prioritarias.
 
 Al igual que ocurre con las donaciones, elegir una carrera profesional con impacto no tiene por qué suponer un gran sacrificio personal: podemos disfrutar de una variedad de trabajos mucho más amplia de lo que habríamos creído antes de haberlos probado.[^39] Además, es poco probable que uno prospere en un trabajo del que no disfruta. Sería insostenible seguir una carrera profesional haciendo algo que uno detesta. En este sentido, mantener la salud física y el bienestar emocional es crucial para no agotarse y poder seguir haciendo el bien a largo plazo. Por lo tanto, elegir una carrera profesional que maximice el impacto social no implica renunciar a una carrera gratificante, estimulante y agradable.[^39a]
 
@@ -188,7 +188,7 @@ Para hacer el mayor bien posible, los utilitaristas suelen donar dinero a organi
   - [Biblioteca Altruismo Eficaz](https://www.altruismoeficaz.net/): Sitio web que ofrece recursos en línea sobre el altruismo eficaz.
   - [Effective Altruism Forum](https://forum.effectivealtruism.org/): Foro en línea para debatir cuestiones relacionadas con el altruismo eficaz.
   - [GiveWell](https://www.givewell.org/): Evaluador de organizaciones benéficas cuyo objetivo es encontrar oportunidades de donación excepcionales.
-  - [80 000 Horas](https://80000hours.org/): Organización sin ánimo de lucro dedicada a la investigación y a ayudar a personas con talento a maximizar el impacto social de sus carreras profesionales.
+  - [80 000 Horas](https://80000hours.global/es): Organización sin ánimo de lucro dedicada a la investigación y a ayudar a personas con talento a maximizar el impacto social de sus carreras profesionales.
   - [Giving What We Can](https://www.givingwhatwecan.org/): Comunidad de personas que se han comprometido a donar el 10 % de sus ingresos a lo largo de su vida a organizaciones benéficas eficaces.
   - [Charity Entrepreneurship](https://www.charityentrepreneurship.com/): Incubadora de organizaciones benéficas que ayuda a poner en marcha múltiples organizaciones benéficas de gran impacto cada año.
 - Pódcasts sobre altruismo eficaz y utilitarismo:
@@ -270,7 +270,7 @@ Para hacer el mayor bien posible, los utilitaristas suelen donar dinero a organi
 [^33]:
     {{< cite Givewell2019YourDollarGoesa >}}
 
-    {{< cite Ord2013MoralImperativeCosteffectiveness >}}
+    {{< cite Ord2019MoralImperativeCosteffectiveness >}}
 
 [^34]: {{< cite GiveWell2010YourDollarGoes >}}
 [^35]: {{< cite Stevenson2013SubjectiveWellbeingIncome >}}
