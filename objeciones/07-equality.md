@@ -21,7 +21,7 @@ Algunos argumentan que el utilitarismo entra en conflicto con el ideal de iguald
 
 ![Utilitarismo e igualdad — objeciones al utilitarismo](/img/equality1.es.svg)
 
-Desde el punto de vista del utilitarismo, sólo la suma total de bienestar determina el valor de un resultado: no importa cómo se distribuya ese bienestar entre las personas. Dado que la suma total del bienestar es mayor en _desigualdad_ que en _igualdad_, el resultado desigual es preferible según el utilitarismo.
+Desde el punto de vista del utilitarismo, solo la suma total de bienestar determina el valor de un resultado: no importa cómo se distribuya ese bienestar entre las personas. Dado que la suma total del bienestar es mayor en _desigualdad_ que en _igualdad_, el resultado desigual es preferible según el utilitarismo.
 
 Algunos filósofos cuestionan la teoría utilitarista con respecto a esta elección, alegando que la distribución igualitaria del bienestar en _igualdad_ proporciona una razón para elegir esta opción. Desde este punto de vista, el bienestar total no es lo único que importa, sino también la igualdad en la distribución. La igualdad, se afirma, es una consideración moral importante que los utilitaristas pasan por alto.
 
@@ -53,7 +53,7 @@ Si se expresa en tales términos, pensamos que ya no es intuitivamente obvio que
 
 ## A los rivales no les va mejor
 
-La tercera línea de respuesta es mostrar que las teorías rivales tienen implicaciones aún más contraintuitivas en este ámbito. Por ejemplo, el [igualitarismo](/alternativas-cercanas-al-utilitarismo/#igualitarismo-y-justicia-distributiva) está sujeto a la _objeción de igualar hacia abajo_, según la cual se permite perjudicar a quienes están en mejor situación (sin beneficiar a nadie) ya que eso tiene el efecto de aumentar la igualdad.[^3] Si no creemos que haya nada bueno en _igualar hacia abajo_, entonces nuestro juicio apoya el punto de vista utilitarista de que la igualdad sólo es valiosa instrumentalmente: valiosa cuando y porque sirve para promover el bienestar general.[^4]
+La tercera línea de respuesta es mostrar que las teorías rivales tienen implicaciones aún más contraintuitivas en este ámbito. Por ejemplo, el [igualitarismo](/alternativas-cercanas-al-utilitarismo/#igualitarismo-y-justicia-distributiva) está sujeto a la _objeción de igualar hacia abajo_, según la cual se permite perjudicar a quienes están en mejor situación (sin beneficiar a nadie) ya que eso tiene el efecto de aumentar la igualdad.[^3] Si no creemos que haya nada bueno en _igualar hacia abajo_, entonces nuestro juicio apoya el punto de vista utilitarista de que la igualdad solo es valiosa instrumentalmente: valiosa cuando y porque sirve para promover el bienestar general.[^4]
 
 También podemos demostrar que las alternativas a la distribución utilitarista del bienestar infringen un principio llamado _[Pareto ex ante](/argumentos-a-favor-del-utilitarismo/#pareto-_ex-ante_)_: en una elección entre dos apuestas, si todo el mundo prefiere racionalmente la apuesta A a la apuesta B, entonces la apuesta A es mejor que la apuesta B.
 
