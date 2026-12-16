@@ -52,7 +52,7 @@ Los humanos somos maestros del autoengaño y el razonamiento motivado. Si algo n
 
 Aun así, en muchos contextos estos otros factores no serán relevantes, y la cuestión de lo que moralmente debemos hacer se reducirá a la cuestión de cómo debemos tratarnos los unos a los otros. Muchos de los desacuerdos más profundos entre los utilitaristas y sus críticos se refieren precisamente a esta cuestión. Y el velo de la ignorancia parece relevante aquí. El hecho de que alguna acción sea la que _todos los afectados preferirían personalmente_ por detrás del velo de la ignorancia parece socavar las afirmaciones de los críticos de que algún individuo ha sido _maltratado_ por esa acción o tiene motivos para quejarse de ella.
 
-### Pareto _ex ante_
+### Pareto _ex ante_ {#pareto-ex-ante}
 
 Una mejora Pareto es mejor para algunas personas y peor para ninguna. Cuando los resultados son inciertos, podemos evaluar la _perspectiva_ asociada a una acción: el abanico de posibles resultados, ponderados por la probabilidad de cada uno. Se puede considerar que una perspectiva es mejor para una persona cuando le ofrece un mayor bienestar [en términos esperados](/elementos-y-tipos-de-utilitarismo/#utilitarismo-de-expectativas-y-utilitarismo-objetivo), o _ex ante_.[^12] Uniendo estos conceptos, podemos formular el siguiente principio:
 
@@ -102,7 +102,7 @@ Cabe preguntarse: si el respeto a los demás requiere no hacerles daño (incluso
 
 De hecho, no está nada claro que exista una distinción clara entre "hacer" y "permitir". A veces se puede "hacer" algo permaneciendo totalmente inmóvil.[^25] Asimismo, cuando un médico desconecta a un paciente terminal de las máquinas de soporte vital, se suele considerar que está "dejando morir"; pero si un mafioso, preocupado por el testimonio potencialmente incriminatorio de un informante, se cuela en el hospital y desconecta su soporte vital, es más probable que consideremos que se trata de un "asesinato".[^26] Jonathan Bennett argumenta extensamente que no existe una distinción satisfactoria y totalmente general entre hacer y permitir, al menos ninguna que reivindique la relevancia moral que los deontólogos quieren atribuir a esa distinción.[^27] Si Bennett tiene razón, entonces eso podría obligarnos a adoptar en su lugar alguna forma de consecuencialismo (como el utilitarismo).
 
-### Sesgo del _statu quo_
+### Sesgo del _statu quo_ {#sesgo-del-statu-quo}
 
 La oposición a las compensaciones utilitaristas —es decir, a las acciones que confieren beneficios a unos a expensas de imponer costos menores a otros— equivaldría a una especie de sesgo del _statu quo_, que da prioridad a _preservar los privilegios_ por sobre promover el bienestar en general.
 
