@@ -19,7 +19,7 @@ gradientBottom: "#571B9E"
 
 A menudo, los críticos alegan que el utilitarismo _instrumentaliza_ a la gente de forma objetable: nos trata como "meros medios" para un bien mayor, en lugar de valorar adecuadamente a las personas como "fines en sí mismas".[^1] En este artículo, evaluamos si se trata de una objeción razonable.
 
-Hay algo muy atractivo en la _fórmula de la humanidad_ kantiana, según la cual debes obrar "de tal modo que trates a la humanidad, ya sea en tu propia persona o en la de cualquier otro, siempre como un fin y nunca meramente como un medio".[^2] Si el utilitarismo fuera realmente incompatible con el significado llano de esta fórmula, ello constituiría una seria objeción a la teoría. Pues entonces se demostraría que es incompatible con el punto básico de que las personas tienen valor intrínseco como fines en sí mismas.
+Hay algo muy atractivo en la _fórmula de la humanidad_ kantiana, según la cual debes obrar "de tal modo que uses la humanidad, tanto en tu persona como en la persona de cualquier otro, siempre como un fin al mismo tiempo y nunca solamente como un medio".[^2] Si el utilitarismo fuera realmente incompatible con el significado llano de esta fórmula, ello constituiría una seria objeción a la teoría. Pues entonces se demostraría que es incompatible con el punto básico de que las personas tienen valor intrínseco como fines en sí mismas.
 
 ¿Por qué pensar que el utilitarismo trata a cualquier persona meramente como un medio? Cabe explorar tres posibilidades. La primera consiste en omitir por error la palabra crucial "meramente", aunque esto cambie radicalmente el significado de la fórmula de la humanidad de una manera que socava su plausibilidad. La segunda gira en torno a la preferencia utilitarista por salvar vidas que a su vez son más útiles instrumentalmente para ayudar indirectamente a otros. Y la tercera implica una interpretación característicamente kantiana de lo que es esencial para tratar a alguien como un fin en sí mismo. Pero como veremos, ninguna de estas tres maniobras valida la conclusión de que el utilitarismo atenta contra el sentido llano de la fórmula de la humanidad, o trata a alguien literalmente como un "mero medio".
 
@@ -79,7 +79,7 @@ Pero puede haber otras objeciones, estrechamente relacionadas, que la gente a ve
 - {{< cite Parfit2011WhatMattersVolume "cap. 9: Merely as a means" >}}
 
 [^1]: En sentido estricto, esta objeción se aplica a todas las teorías consecuencialistas (agregativas). Las respuestas que ofrecemos en nombre del utilitarismo en este artículo se aplicarían igualmente en defensa de otras teorías consecuencialistas.
-[^2]: {{< cite Kant1785GrundlegungZurMetaphysik "p. 429|10" >}}
+[^2]: {{< cite Kant1921FundamentacionDeMetafisica "p. 79" >}}
 [^3]: Específicamente, estarían dispuestos a sacrificar bienes que sumaran una pérdida de valor de bienestar igual o menor, para aliviar esta carga.
 [^4]: Cf. {{< cite Parfit2011WhatMattersVolume "cap. 9: Merely as a means" >}}
 [^5]: {{< cite Kamm1998AreThereIrrelevant "p. 147" >}}

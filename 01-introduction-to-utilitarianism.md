@@ -36,7 +36,7 @@ Aunque la historia no puede decirnos directamente qué teoría moral es la corre
 
 [John Stuart Mill](https://altruismoeficaz.net/autores/john-stuart-mill) defendió la provisión de asistencia social a los pobres y la libertad de expresión. Fue el segundo diputado del Parlamento británico en reclamar el sufragio femenino[^5] y abogó por la igualdad de género en general. En su ensayo {{< cite "-Mill1869SubjectionOfWomen" >}},[^6] Mill sostenía que
 
-> el principio que regula las relaciones sociales existentes entre los dos sexos —la subordinación jurídica de un sexo al otro— es moralmente incorrecto en sí mismo, y actualmente uno de los principales obstáculos para el mejoramiento humano; y que debería ser sustituido por un principio de perfecta igualdad, que no admita ningún poder o privilegio por una de las partes, ni incapacidad por la otra.[^7]
+> el principio que regula las actuales relaciones sociales entre ambos sexos —la subordinación legal de un sexo al otro— es en sí mismo erróneo, y ahora uno de los principales impedimentos para la mejora del género humano; y que debería ser sustituido por el principio de perfecta igualdad entre ambos, sin admitir poder o privilegio en uno, ni inferioridad en el otro.[^7]
 
 En una línea similar, [Henry Sidgwick](https://altruismoeficaz.net/autores/henry-sidgwick) abogó por la educación de las mujeres y la libertad de la educación respecto a las doctrinas religiosas. Los utilitaristas modernos como [Peter Singer](https://altruismoeficaz.net/autores/peter-singer) son firmes defensores de la lucha contra problemas morales acuciantes como la pobreza extrema y la cría intensiva de animales.[^8]
 
@@ -136,7 +136,7 @@ En el capítulo siguiente se analizan más a fondo los cuatro elementos de las t
 
 [^6]: Mill atribuye muchas de las ideas de _El sometimiento de la mujer_ a su esposa, [Harriet Taylor Mill](https://altruismoeficaz.net/autores/harriet-taylor-mill). Véase {{< cite Mill2016Autobiography "p. 166" >}}
 
-[^7]: {{< cite Mill1869SubjectionOfWomen "p. 1" >}}
+[^7]: {{< cite Mill2020SometimientoDeMujer "p. 29" >}}
 
 [^8]: Sobre la pobreza extrema, véase {{< cite Singer2009LifeYouCan1 >}}
 

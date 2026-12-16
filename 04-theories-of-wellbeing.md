@@ -218,7 +218,7 @@ El próximo capítulo aborda la _ética de la población_, y cómo evaluar resul
 - {{< cite Griffin1988WellbeingItsMeaning >}}
 - {{< cite Lin2014PluralismAboutWell >}}
 
-[^1]: {{< cite Bentham1826TheoriePeinesEt "lib. 3, cap. 1" >}}
+[^1]: {{< cite Bentham1826TheoriePeinesEt "p. 234" >}}
 [^2]: Para un panorama más detallado de las teorías del bienestar, véase {{< cite Crisp2001Wellbeing "sec. 4" >}}
 [^3]:
     Esta clasificación tripartita está muy extendida en la literatura, siguiendo a {{< cite Parfit1984WhatMakesSomeone >}} Sin embargo, ha sido criticada: {{< cite Woodard2013ClassifyingTheoriesOf >}}
