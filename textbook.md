@@ -5,7 +5,7 @@ book: "Una introducción al utilitarismo"
 subtitle: "De la teoría a la práctica"
 year: " " # hack so `single.html` displays properly
 author: "Richard Yetter Chappell, Darius Meissner y William MacAskill"
-description: "Introducción al Utilitarismo es un libro de texto de acceso abierto y revisado por pares que ofrece una introducción concisa, accesible y estimulante al utilitarismo moderno, dirigida a estudiantes universitarios"
+description: "«Introducción al utilitarismo» es un libro de texto de acceso abierto y revisado por pares que ofrece una introducción concisa, accesible y estimulante al utilitarismo moderno, dirigida a estudiantes universitarios"
 date: 2023-01-29
 ---
 
